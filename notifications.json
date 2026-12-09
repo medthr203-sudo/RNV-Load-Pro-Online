@@ -1,12 +1,12 @@
 {
   "Enabled": true,
-  "Id": "update-038",
+  "Id": "update-039",
   "Type": "Update",
   "Title": "Nouvelle version disponible — RNV Load Pro 1.9.0",
   "Message": "Nouvelle mise à jour de RNV Load Pro 1.9.0 disponible. Cette version introduit le calcul des charges de vent sur les toitures isolées conformément au RNV 2013. Version de démonstration accessible sans activation. Interface multilingue en français, anglais et arabe.",
   "Version": "1.9.0",
   "Url": "",
   "DownloadUrl": "https://github.com/medthr203-sudo/RNV-Load-Pro-Online/releases/download/v1.9.0/RNV_Load_Pro_Setup.exe",
-  "Sha256": "4910dc64ad9ade96966c9c06a451cde0a00fb48a071f1c3297df6f4fcd0fbf4b",
+  "Sha256": "736c02a8aacaf9d7a2110b1b0b23267a899d288f54c9b5bd2b067fd1c9b5e073",
   "PublishedAt": "09/12/2026"
 }
